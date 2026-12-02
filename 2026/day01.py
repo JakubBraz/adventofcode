@@ -19,7 +19,8 @@ def parse_input(inp):
     return inp
 
 
-# parsed = parse_input(inp01.test_input)
-parsed = parse_input(inp01.raw_input)
-print(part1(parsed))
-print(part2(parsed))
+if __name__ == "__main__":
+    # parsed = parse_input(inp01.test_input)
+    parsed = parse_input(inp01.raw_input)
+    print(part1(parsed))
+    print(part2(parsed))
